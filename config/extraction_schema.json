@@ -1,0 +1,82 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "California Cabernet Sauvignon Tasting Features",
+  "description": "Structured feature extraction for Cabernet Sauvignon reviews. Base every judgment strictly on the review text. Do not infer from region, producer, or price.",
+  "type": "object",
+  "required": [
+    "fruit_ripeness",
+    "red_fruit",
+    "black_fruit",
+    "dried_baked_fruit",
+    "herbal",
+    "earthy",
+    "savory_meaty",
+    "floral",
+    "oak_heavy",
+    "baking_spice",
+    "tannin_grip",
+    "acidity_notable",
+    "body_full",
+    "elegance_restraint"
+  ],
+  "properties": {
+    "fruit_ripeness": {
+      "type": "string",
+      "enum": ["low", "moderate", "high"],
+      "description": "Overall fruit ripeness level. 'low' if fruit is described as tart, underripe, restrained, or barely present. 'moderate' if fruit is fresh and defined but not dominant (cherry, currant, plum without intensifiers). 'high' if fruit is described as jammy, baked, overripe, lush, concentrated, or uses terms like blueberry jam, fig, raisin, or candied fruit."
+    },
+    "red_fruit": {
+      "type": "boolean",
+      "description": "Does the review mention red fruit? true if ANY of: cherry, red cherry, cranberry, raspberry, red currant, pomegranate, strawberry, red berry, red fruit. false if none."
+    },
+    "black_fruit": {
+      "type": "boolean",
+      "description": "Does the review mention black fruit? true if ANY of: blackberry, black cherry, black currant, cassis, black plum, blueberry, dark fruit, black fruit. false if none."
+    },
+    "dried_baked_fruit": {
+      "type": "boolean",
+      "description": "Does the review mention dried, baked, or preserved fruit? true if ANY of: fig, raisin, prune, baked fruit, dried fruit, fruit leather, jam, jammy, compote, marmalade, candied. false if none."
+    },
+    "herbal": {
+      "type": "boolean",
+      "description": "Does the review mention herbal characteristics? true if ANY of: herb, herbal, sage, oregano, thyme, rosemary, bay leaf, dried herb, green herb, garrigue, mountain herb. false if none."
+    },
+    "earthy": {
+      "type": "boolean",
+      "description": "Does the review mention earth or mineral tones? true if ANY of: earthy, earth, mushroom, forest floor, truffle, dusty, dust, soil, gravel, graphite, mineral, slate, iron, wet stone, chalky. false if none."
+    },
+    "savory_meaty": {
+      "type": "boolean",
+      "description": "Does the review mention savory or meaty characteristics? true if ANY of: savory, meaty, meat, sanguine, leather, leathery, tobacco, cigar, game, umami, olive, soy. false if none."
+    },
+    "floral": {
+      "type": "boolean",
+      "description": "Does the review mention floral notes? true if ANY of: floral, violet, lavender, rose, perfumed, flower, blossom. false if none."
+    },
+    "oak_heavy": {
+      "type": "boolean",
+      "description": "Does the review describe oak as prominent, dominant, or a defining characteristic? true if the reviewer describes oak as heavy, dominant, pushy, big, or leading — e.g. 'heavily oaked', 'big oak', 'oaky', 'dominated by new oak', 'strong vanilla', 'coconut-laden'. Also true if multiple strong oak markers appear together (vanilla + toast + coconut, char + smoky + cedar). false if oak is mentioned casually, described as integrated/subtle/background, or not mentioned at all."
+    },
+    "baking_spice": {
+      "type": "boolean",
+      "description": "Does the review mention baking or warm spice? true if ANY of: clove, cinnamon, nutmeg, baking spice, allspice, cardamom, anise, licorice. false if none."
+    },
+    "tannin_grip": {
+      "type": "string",
+      "enum": ["soft", "moderate", "firm"],
+      "description": "Tannin texture and grip level. 'soft' if tannins described as soft, silky, supple, velvety, smooth, polished, or round. 'moderate' if tannins present but not emphasized, or described as integrated or balanced. 'firm' if tannins described as firm, grippy, tight, chewy, gripping, muscular, sinewy, dusty, chalky, tannic, big, dense, or aggressive."
+    },
+    "acidity_notable": {
+      "type": "boolean",
+      "description": "Does the review call attention to acidity? true if the reviewer emphasizes acid using words like: bright, tart, crisp, sharp, vibrant, racy, zesty, tangy, fresh acidity, good acidity, high acidity, lively. false if acidity is not mentioned, described as low/soft, or only implied."
+    },
+    "body_full": {
+      "type": "boolean",
+      "description": "Does the review describe the wine as full-bodied or heavy in weight? true if described as: full-bodied, full bodied, thick, dense, big, massive, hefty, heavy, concentrated, weighty. false if described as medium-bodied, lighter, or body is not emphasized."
+    },
+    "elegance_restraint": {
+      "type": "boolean",
+      "description": "Does the review use language of elegance or restraint? true if ANY of: elegant, elegance, refined, restrained, understated, nuanced, subtle, graceful, delicate, classical, classically styled, poised, finesse. false if none of these appear."
+    }
+  }
+}

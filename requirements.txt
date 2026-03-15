@@ -1,0 +1,9 @@
+matplotlib
+numpy
+openai
+pandas
+pyarrow
+python-dotenv
+rich
+scikit-learn
+umap-learn

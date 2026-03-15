@@ -1,0 +1,1162 @@
+{
+  "n_wines": 1220,
+  "k": 6,
+  "feature_distributions": [
+    {
+      "feature": "black_fruit",
+      "count": 785,
+      "prevalence": 0.6434
+    },
+    {
+      "feature": "body_full",
+      "count": 755,
+      "prevalence": 0.6189
+    },
+    {
+      "feature": "tannin_grip: firm",
+      "count": 614,
+      "prevalence": 0.5033
+    },
+    {
+      "feature": "fruit_ripeness: high",
+      "count": 556,
+      "prevalence": 0.4557
+    },
+    {
+      "feature": "fruit_ripeness: moderate",
+      "count": 554,
+      "prevalence": 0.4541
+    },
+    {
+      "feature": "savory_meaty",
+      "count": 513,
+      "prevalence": 0.4205
+    },
+    {
+      "feature": "red_fruit",
+      "count": 508,
+      "prevalence": 0.4164
+    },
+    {
+      "feature": "herbal",
+      "count": 431,
+      "prevalence": 0.3533
+    },
+    {
+      "feature": "earthy",
+      "count": 416,
+      "prevalence": 0.341
+    },
+    {
+      "feature": "oak_heavy",
+      "count": 380,
+      "prevalence": 0.3115
+    },
+    {
+      "feature": "baking_spice",
+      "count": 358,
+      "prevalence": 0.2934
+    },
+    {
+      "feature": "tannin_grip: soft",
+      "count": 355,
+      "prevalence": 0.291
+    },
+    {
+      "feature": "acidity_notable",
+      "count": 292,
+      "prevalence": 0.2393
+    },
+    {
+      "feature": "tannin_grip: moderate",
+      "count": 251,
+      "prevalence": 0.2057
+    },
+    {
+      "feature": "elegance_restraint",
+      "count": 188,
+      "prevalence": 0.1541
+    },
+    {
+      "feature": "dried_baked_fruit",
+      "count": 142,
+      "prevalence": 0.1164
+    },
+    {
+      "feature": "fruit_ripeness: low",
+      "count": 110,
+      "prevalence": 0.0902
+    },
+    {
+      "feature": "floral",
+      "count": 90,
+      "prevalence": 0.0738
+    }
+  ],
+  "kmeans_diagnostics": [
+    {
+      "k": 2,
+      "inertia": 19281,
+      "silhouette": 0.123,
+      "inertia_drop_pct": null
+    },
+    {
+      "k": 3,
+      "inertia": 17595,
+      "silhouette": 0.151,
+      "inertia_drop_pct": 0.087
+    },
+    {
+      "k": 4,
+      "inertia": 16558,
+      "silhouette": 0.137,
+      "inertia_drop_pct": 0.059
+    },
+    {
+      "k": 5,
+      "inertia": 15418,
+      "silhouette": 0.131,
+      "inertia_drop_pct": 0.069
+    },
+    {
+      "k": 6,
+      "inertia": 14498,
+      "silhouette": 0.138,
+      "inertia_drop_pct": 0.06
+    },
+    {
+      "k": 7,
+      "inertia": 13867,
+      "silhouette": 0.141,
+      "inertia_drop_pct": 0.044
+    },
+    {
+      "k": 8,
+      "inertia": 13171,
+      "silhouette": 0.144,
+      "inertia_drop_pct": 0.05
+    },
+    {
+      "k": 9,
+      "inertia": 12902,
+      "silhouette": 0.133,
+      "inertia_drop_pct": 0.02
+    },
+    {
+      "k": 10,
+      "inertia": 12461,
+      "silhouette": 0.144,
+      "inertia_drop_pct": 0.034
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "name": "Blackberry & Sage",
+      "description": "A dark, savory Cabernet style marked by black currant and blackberry, lots of sage, cedar and tobacco, and a chewy oak-laced frame that feels built for the cellar.",
+      "n": 260,
+      "median_price": 65.0,
+      "mean_points": 89.9,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.4385,
+          "overall_mean": 0.4164,
+          "delta": 0.0221
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.6808,
+          "overall_mean": 0.6434,
+          "delta": 0.0374
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 0.0077,
+          "overall_mean": 0.1164,
+          "delta": -0.1087
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.4269,
+          "overall_mean": 0.3533,
+          "delta": 0.0736
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.3885,
+          "overall_mean": 0.341,
+          "delta": 0.0475
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.4577,
+          "overall_mean": 0.4205,
+          "delta": 0.0372
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.0346,
+          "overall_mean": 0.0738,
+          "delta": -0.0392
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.3885,
+          "overall_mean": 0.3115,
+          "delta": 0.077
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.2808,
+          "overall_mean": 0.2934,
+          "delta": -0.0126
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.25,
+          "overall_mean": 0.2393,
+          "delta": 0.0107
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.5808,
+          "overall_mean": 0.6189,
+          "delta": -0.0381
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.1731,
+          "overall_mean": 0.1541,
+          "delta": 0.019
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.0902,
+          "delta": -0.0902
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.4541,
+          "delta": 0.5459
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.4557,
+          "delta": -0.4557
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.291,
+          "delta": -0.291
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.2057,
+          "delta": -0.2057
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.5033,
+          "delta": 0.4967
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Atlas Peak",
+          "count": 5,
+          "lift": 1.8
+        },
+        {
+          "region": "Diamond Mountain District",
+          "count": 13,
+          "lift": 1.74
+        },
+        {
+          "region": "Moon Mountain District Sonoma County",
+          "count": 6,
+          "lift": 1.66
+        },
+        {
+          "region": "Mount Veeder",
+          "count": 10,
+          "lift": 1.51
+        },
+        {
+          "region": "Stags Leap District",
+          "count": 5,
+          "lift": 1.3
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Hall 2014 Eighteen Seventy-Three Cabernet Sauvignon (Napa Valley)",
+          "points": 95,
+          "price": 80.0,
+          "region_1": "Napa Valley",
+          "description": "A 100% varietal wine, this is brawny in tannin and big in oak, yet completely beguiling in an underlying delicacy of refined power. Chalky texture that traffics in tobacco and leather overlays elusive fruit and persistent earthiness, a mix of blueberry and blackberry bramble and mountain sage. "
+        },
+        {
+          "title": "Freemark Abbey 2013 Cabernet Sauvignon (Rutherford)",
+          "points": 91,
+          "price": 70.0,
+          "region_1": "Rutherford",
+          "description": "Herbal, dusty and oaky on the nose, this wine is sourced from such impressive vineyard sites as Bosche Vineyard and Wood Ranch, and employs small amounts of Merlot, Petit Verdot and Cabernet Franc. Black currant, dark cherry and clove flavors dominate in this classic, medium-bodied wine with firm tannin and bright acidity. "
+        },
+        {
+          "title": "Robert Mondavi 2014 Cabernet Sauvignon (Napa Valley)",
+          "points": 88,
+          "price": 28.0,
+          "region_1": "Napa Valley",
+          "description": "Classic and restrained, with herbal components and a firm tannic backbone, this is a finely made wine at a respectable price that's easy to enjoy and share. Savory currant, leather and oak define it best. "
+        }
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "name": "Leather & Cigar",
+      "description": "A hulking, ultra-ripe Cabernet profile defined by dense dark fruit, leather, tobacco and smoky oak, with a full weight and stubborn tannins that make it feel built for the cellar.",
+      "n": 225,
+      "median_price": 75.0,
+      "mean_points": 89.8,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.2844,
+          "overall_mean": 0.4164,
+          "delta": -0.132
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.72,
+          "overall_mean": 0.6434,
+          "delta": 0.0766
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.1164,
+          "delta": -0.1164
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.3822,
+          "overall_mean": 0.3533,
+          "delta": 0.0289
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.4089,
+          "overall_mean": 0.341,
+          "delta": 0.0679
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.5022,
+          "overall_mean": 0.4205,
+          "delta": 0.0817
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.0622,
+          "overall_mean": 0.0738,
+          "delta": -0.0116
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.4133,
+          "overall_mean": 0.3115,
+          "delta": 0.1018
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.2489,
+          "overall_mean": 0.2934,
+          "delta": -0.0445
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.1333,
+          "overall_mean": 0.2393,
+          "delta": -0.106
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.9022,
+          "overall_mean": 0.6189,
+          "delta": 0.2833
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.0489,
+          "overall_mean": 0.1541,
+          "delta": -0.1052
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.0902,
+          "delta": -0.0902
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.4541,
+          "delta": -0.4541
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.4557,
+          "delta": 0.5443
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.291,
+          "delta": -0.291
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.2057,
+          "delta": -0.2057
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.5033,
+          "delta": 0.4967
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Howell Mountain",
+          "count": 13,
+          "lift": 2.2
+        },
+        {
+          "region": "Spring Mountain District",
+          "count": 6,
+          "lift": 2.17
+        },
+        {
+          "region": "Knights Valley",
+          "count": 8,
+          "lift": 1.97
+        },
+        {
+          "region": "Coombsville",
+          "count": 5,
+          "lift": 1.36
+        },
+        {
+          "region": "Rutherford",
+          "count": 17,
+          "lift": 1.11
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Black Stallion 2016 Barrel Reserve Cabernet Sauvignon (Napa Valley)",
+          "points": 94,
+          "price": 98.0,
+          "region_1": "Napa Valley",
+          "description": "This is a barrel selection from several sites, the majority of the grapes from Atlas Peak and other high-elevation vineyards. It's a bold, brawny wine that was aged in 100% new French oak, 13% of it double-barreled, for 28 months. While herbal and earthy, it also shows rich blackberry, currant, dark chocolate and tobacco. Enjoy 2026\u20132031. "
+        },
+        {
+          "title": "Conclusion 2014 Stagecoach Vineyard Limited Production Cabernet Sauvignon (Napa Valley)",
+          "points": 90,
+          "price": 64.0,
+          "region_1": "Napa Valley",
+          "description": "This is a juicy, earthy wine from a tremendous site, that's firm and thick in tannic structure. Cedar, tobacco and dill complement the bolder swathes of black fruit that's powerfully concentrated and grippy in coconut oak. "
+        },
+        {
+          "title": "Whitehall Lane 2015 Mancino Lanciatore Cabernet Sauvignon (Napa Valley)",
+          "points": 88,
+          "price": 65.0,
+          "region_1": "Napa Valley",
+          "description": "Herbal and thick in tannin, this wine possesses a wealth of full-bodied ripeness and oak, with a savory earthy backbone of tree bark, sage and tobacco. The fruit is elusive, more dark and brooding than expressive, with plenty of heat on offer. "
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "name": "Velvet Cherry Mocha",
+      "description": "A plush, easygoing Cabernet style marked by ultra-soft tannins and rounded cherry-cassis fruit, with mocha, vanilla and sweet spice taking the place of herbal or rugged edges.",
+      "n": 283,
+      "median_price": 60.0,
+      "mean_points": 90.0,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.5053,
+          "overall_mean": 0.4164,
+          "delta": 0.0889
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.6219,
+          "overall_mean": 0.6434,
+          "delta": -0.0215
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.1164,
+          "delta": -0.1164
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.2332,
+          "overall_mean": 0.3533,
+          "delta": -0.1201
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.2509,
+          "overall_mean": 0.341,
+          "delta": -0.0901
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.3428,
+          "overall_mean": 0.4205,
+          "delta": -0.0777
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.0813,
+          "overall_mean": 0.0738,
+          "delta": 0.0075
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.212,
+          "overall_mean": 0.3115,
+          "delta": -0.0995
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.318,
+          "overall_mean": 0.2934,
+          "delta": 0.0246
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.2085,
+          "overall_mean": 0.2393,
+          "delta": -0.0308
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.47,
+          "overall_mean": 0.6189,
+          "delta": -0.1489
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.1908,
+          "overall_mean": 0.1541,
+          "delta": 0.0367
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.0902,
+          "delta": -0.0902
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 0.6007,
+          "overall_mean": 0.4541,
+          "delta": 0.1466
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 0.3993,
+          "overall_mean": 0.4557,
+          "delta": -0.0564
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.291,
+          "delta": 0.709
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.2057,
+          "delta": -0.2057
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.5033,
+          "delta": -0.5033
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Oak Knoll District",
+          "count": 7,
+          "lift": 1.78
+        },
+        {
+          "region": "Rutherford",
+          "count": 23,
+          "lift": 1.19
+        },
+        {
+          "region": "St. Helena",
+          "count": 9,
+          "lift": 1.18
+        },
+        {
+          "region": "Sonoma County",
+          "count": 12,
+          "lift": 1.15
+        },
+        {
+          "region": "Oakville",
+          "count": 13,
+          "lift": 1.14
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Textbook 2016 Cabernet Sauvignon (Napa Valley)",
+          "points": 88,
+          "price": 29.0,
+          "region_1": "Napa Valley",
+          "description": "With 10% Merlot, this is a soft, approachable and nuanced red wine, with elegant layers of red fruit, pencil shavings and cedar. It finishes in a richer note of coffee and oak. "
+        },
+        {
+          "title": "Luna 2016 Winemaker's Reserve Cabernet Sauvignon (Napa Valley)",
+          "points": 91,
+          "price": 65.0,
+          "region_1": "Napa Valley",
+          "description": "This is Old World in style, subdued and elegantly layered in dark cherry and plum. Structured and soft in its youth, it contains 5% Petit Verdot and finishes in a nuanced reminder of toasted oak and vanilla. "
+        },
+        {
+          "title": "Sojourn 2015 Cabernet Sauvignon (Oakville)",
+          "points": 90,
+          "price": 69.0,
+          "region_1": "Oakville",
+          "description": "This is an approachable, rounded and likable appellation wine, robustly built and shy in fruit, with soft, smooth layers of clove, red cherry and plum. "
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "name": "Cassis & Clove",
+      "description": "Defined by juicy black currant and cherry fruit seasoned with cinnamon, clove and pepper, this cluster is full-bodied yet balanced, with bright lift, restrained oak and consistently even-handed tannins.",
+      "n": 203,
+      "median_price": 65.0,
+      "mean_points": 90.3,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.4926,
+          "overall_mean": 0.4164,
+          "delta": 0.0762
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.7438,
+          "overall_mean": 0.6434,
+          "delta": 0.1004
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.1164,
+          "delta": -0.1164
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.3251,
+          "overall_mean": 0.3533,
+          "delta": -0.0282
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.3744,
+          "overall_mean": 0.341,
+          "delta": 0.0334
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.3645,
+          "overall_mean": 0.4205,
+          "delta": -0.056
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.133,
+          "overall_mean": 0.0738,
+          "delta": 0.0592
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.2167,
+          "overall_mean": 0.3115,
+          "delta": -0.0948
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.3892,
+          "overall_mean": 0.2934,
+          "delta": 0.0958
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.335,
+          "overall_mean": 0.2393,
+          "delta": 0.0957
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.6158,
+          "overall_mean": 0.6189,
+          "delta": -0.0031
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.197,
+          "overall_mean": 0.1541,
+          "delta": 0.0429
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.0902,
+          "delta": -0.0902
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 0.6108,
+          "overall_mean": 0.4541,
+          "delta": 0.1567
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 0.3892,
+          "overall_mean": 0.4557,
+          "delta": -0.0665
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.291,
+          "delta": -0.291
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.2057,
+          "delta": 0.7943
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.5033,
+          "delta": -0.5033
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Howell Mountain",
+          "count": 9,
+          "lift": 1.69
+        },
+        {
+          "region": "Dry Creek Valley",
+          "count": 10,
+          "lift": 1.58
+        },
+        {
+          "region": "St. Helena",
+          "count": 8,
+          "lift": 1.46
+        },
+        {
+          "region": "Diamond Mountain District",
+          "count": 7,
+          "lift": 1.2
+        },
+        {
+          "region": "Alexander Valley",
+          "count": 22,
+          "lift": 1.16
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Elyse 2013 Morisoli Vineyard Cabernet Sauvignon (Rutherford)",
+          "points": 94,
+          "price": 80.0,
+          "region_1": "Rutherford",
+          "description": "Beautifully floral, this wine sings with red cherry and cassis notes and bright acidity. Beneath its fa\u00e7ade of freshness and perfume lies a weighty foundation of toasted oak, forest floor, clove and dark chocolate flavors. Balanced and full-bodied, it shows the dustiness of the appellation in a measured, elegant way. "
+        },
+        {
+          "title": "Smoking Gun 2014 Cabernet Sauvignon (Napa Valley)",
+          "points": 91,
+          "price": 50.0,
+          "region_1": "Napa Valley",
+          "description": "Perfumed lavender opens the way to a softly layered, structured wine that's medium bodied and restrained in tone. Cassis and red cherry are matched by bright, lingering acidity that provides a welcome succulence throughout. "
+        },
+        {
+          "title": "Von Strasser 2013 Cabernet Sauvignon (Diamond Mountain District)",
+          "points": 87,
+          "price": 50.0,
+          "region_1": "Diamond Mountain District",
+          "description": "This wine benefits from additions of 19% Malbec, 5% Petit Verdot and 1% Merlot, the floral nuances of these varieties providing layered fruitiness and subtle texture. Cinnamon, vanilla and raspberry flavors take on a tart, herbal personality as the medium-bodied wine opens in the glass. "
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "name": "Tomato Leaf & Cedar",
+      "description": "A restrained, savory Cabernet built on tart red currant and cranberry, with dried herbs, cedar and meaty leather notes lifted by bright acidity and firm tannins.",
+      "n": 110,
+      "median_price": 65.0,
+      "mean_points": 89.0,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.3455,
+          "overall_mean": 0.4164,
+          "delta": -0.0709
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.1364,
+          "overall_mean": 0.6434,
+          "delta": -0.507
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 0.0091,
+          "overall_mean": 0.1164,
+          "delta": -0.1073
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.5636,
+          "overall_mean": 0.3533,
+          "delta": 0.2103
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.4,
+          "overall_mean": 0.341,
+          "delta": 0.059
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.5818,
+          "overall_mean": 0.4205,
+          "delta": 0.1613
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.0545,
+          "overall_mean": 0.0738,
+          "delta": -0.0193
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.2636,
+          "overall_mean": 0.3115,
+          "delta": -0.0479
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.2273,
+          "overall_mean": 0.2934,
+          "delta": -0.0661
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.4727,
+          "overall_mean": 0.2393,
+          "delta": 0.2334
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.4455,
+          "overall_mean": 0.6189,
+          "delta": -0.1734
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.2091,
+          "overall_mean": 0.1541,
+          "delta": 0.055
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.0902,
+          "delta": 0.9098
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.4541,
+          "delta": -0.4541
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.4557,
+          "delta": -0.4557
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 0.1636,
+          "overall_mean": 0.291,
+          "delta": -0.1274
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 0.1727,
+          "overall_mean": 0.2057,
+          "delta": -0.033
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 0.6636,
+          "overall_mean": 0.5033,
+          "delta": 0.1603
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Coombsville",
+          "count": 5,
+          "lift": 2.77
+        },
+        {
+          "region": "Sonoma Valley",
+          "count": 6,
+          "lift": 1.58
+        },
+        {
+          "region": "Oakville",
+          "count": 5,
+          "lift": 1.13
+        },
+        {
+          "region": "Napa Valley",
+          "count": 48,
+          "lift": 1.02
+        },
+        {
+          "region": "Alexander Valley",
+          "count": 10,
+          "lift": 0.97
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Textbook 2013 Mise en Place Cabernet Sauvignon (Oakville)",
+          "points": 90,
+          "price": 65.0,
+          "region_1": "Oakville",
+          "description": "Herbal in tobacco leaf and cedar, this is a medium-bodied, restrained and elegant wine, structured in robust tannin and mouthfeel with plenty of underlying acidity to keep it fresh and food-friendly. "
+        },
+        {
+          "title": "Tin Barn 2016 Pickberry Vineyard Cabernet Sauvignon (Sonoma Valley)",
+          "points": 88,
+          "price": 38.0,
+          "region_1": "Sonoma Valley",
+          "description": "This is an herbaceous and thickly dense wine from the famous site, a study in mountain forest, sage and savory tobacco. The fruit is red and tart, integrating well within the wine's balance of power and grace. "
+        },
+        {
+          "title": "Lobo 2014 Wulff Vineyards Cabernet Sauvignon (Napa Valley)",
+          "points": 90,
+          "price": 64.0,
+          "region_1": "Napa Valley",
+          "description": "This 100% varietal wine is decidedly savory and herbal\u2014a full-bodied expression of tomato leaf and tobacco, bursting with mushroom and forest floor notes. Leather and black pepper flavors enter the fray midway through, carried forward by firm tannins and fresh, lingering acidity. "
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "name": "Baked Plum & Cocoa",
+      "description": "An ultra-ripe, full-bodied Cabernet style marked by baked plum, blackberry jam and dark chocolate flavors, with plush texture, sweet oak and a broad low-acid richness that makes it feel openly decadent.",
+      "n": 139,
+      "median_price": 75.0,
+      "mean_points": 89.7,
+      "feature_profiles": [
+        {
+          "feature": "red_fruit",
+          "cluster_mean": 0.3525,
+          "overall_mean": 0.4164,
+          "delta": -0.0639
+        },
+        {
+          "feature": "black_fruit",
+          "cluster_mean": 0.7482,
+          "overall_mean": 0.6434,
+          "delta": 0.1048
+        },
+        {
+          "feature": "dried_baked_fruit",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.1164,
+          "delta": 0.8836
+        },
+        {
+          "feature": "herbal",
+          "cluster_mean": 0.2878,
+          "overall_mean": 0.3533,
+          "delta": -0.0655
+        },
+        {
+          "feature": "earthy",
+          "cluster_mean": 0.2302,
+          "overall_mean": 0.341,
+          "delta": -0.1108
+        },
+        {
+          "feature": "savory_meaty",
+          "cluster_mean": 0.3309,
+          "overall_mean": 0.4205,
+          "delta": -0.0896
+        },
+        {
+          "feature": "floral",
+          "cluster_mean": 0.0791,
+          "overall_mean": 0.0738,
+          "delta": 0.0053
+        },
+        {
+          "feature": "oak_heavy",
+          "cluster_mean": 0.3813,
+          "overall_mean": 0.3115,
+          "delta": 0.0698
+        },
+        {
+          "feature": "baking_spice",
+          "cluster_mean": 0.2518,
+          "overall_mean": 0.2934,
+          "delta": -0.0416
+        },
+        {
+          "feature": "acidity_notable",
+          "cluster_mean": 0.1295,
+          "overall_mean": 0.2393,
+          "delta": -0.1098
+        },
+        {
+          "feature": "body_full",
+          "cluster_mean": 0.6763,
+          "overall_mean": 0.6189,
+          "delta": 0.0574
+        },
+        {
+          "feature": "elegance_restraint",
+          "cluster_mean": 0.1079,
+          "overall_mean": 0.1541,
+          "delta": -0.0462
+        },
+        {
+          "feature": "fruit_ripeness_low",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.0902,
+          "delta": -0.0902
+        },
+        {
+          "feature": "fruit_ripeness_moderate",
+          "cluster_mean": 0.0,
+          "overall_mean": 0.4541,
+          "delta": -0.4541
+        },
+        {
+          "feature": "fruit_ripeness_high",
+          "cluster_mean": 1.0,
+          "overall_mean": 0.4557,
+          "delta": 0.5443
+        },
+        {
+          "feature": "tannin_grip_soft",
+          "cluster_mean": 0.3885,
+          "overall_mean": 0.291,
+          "delta": 0.0975
+        },
+        {
+          "feature": "tannin_grip_moderate",
+          "cluster_mean": 0.2086,
+          "overall_mean": 0.2057,
+          "delta": 0.0029
+        },
+        {
+          "feature": "tannin_grip_firm",
+          "cluster_mean": 0.4029,
+          "overall_mean": 0.5033,
+          "delta": -0.1004
+        }
+      ],
+      "top_regions": [
+        {
+          "region": "Sonoma Valley",
+          "count": 7,
+          "lift": 1.46
+        },
+        {
+          "region": "Alexander Valley",
+          "count": 16,
+          "lift": 1.23
+        },
+        {
+          "region": "Sonoma County",
+          "count": 6,
+          "lift": 1.17
+        },
+        {
+          "region": "Oakville",
+          "count": 6,
+          "lift": 1.07
+        },
+        {
+          "region": "Napa Valley",
+          "count": 63,
+          "lift": 1.06
+        }
+      ],
+      "prototypical_reviews": [
+        {
+          "title": "Stewart 2014 Cabernet Sauvignon (Napa Valley)",
+          "points": 94,
+          "price": 70.0,
+          "region_1": "Napa Valley",
+          "description": "A 100% varietal wine, this is an impressive effort, mingling together rich and forward flavors of blackberry cobbler and chocolate around a softly layered yet richly woven core of concentration and power. Decadent, it finishes with a welcoming smoky hint. "
+        },
+        {
+          "title": "D.R. Stephens 2015 Estate Cabernet Sauvignon (Napa Valley)",
+          "points": 91,
+          "price": 85.0,
+          "region_1": "Napa Valley",
+          "description": "Thick and rich in baked plum and toffee flavors, this is a robust, well-made wine that is integrated, supple and pleasantly direct in focus and flavor. "
+        },
+        {
+          "title": "Ballentine 2014 Pocai Vineyard Estate Grown Cabernet Sauvignon (Calistoga)",
+          "points": 88,
+          "price": 85.0,
+          "region_1": "Calistoga",
+          "description": "Smooth, ripe, robust and round, this wine circles the bases in full-bodied flavor and build, showing intense black jammy fruit and dark chocolate notes. "
+        }
+      ]
+    }
+  ]
+}
